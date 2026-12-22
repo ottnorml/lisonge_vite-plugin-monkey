@@ -10,7 +10,7 @@ catalog:
   '@types/fs-extra': 11.0.4
   '@types/minimist': 1.2.5
   '@types/node': 25.6.0
-  '@types/postcss-url': 10.0.4
+  '@types/postcss-url': 10.0.5
   '@types/prompts': 2.4.9
   '@types/react': 19.2.14
   '@types/react-dom': 19.2.3
@@ -37,10 +37,10 @@ catalog:
   minimist: ^1.2.8
   mrmime: ^2.0.1
   normalize.css: 8.0.1
-  open: ^11.0.0
+  open: ^11.0.4
   picocolors: ^1.1.1
   pinia: 3.0.4
-  postcss-url: ^10.1.3
+  postcss-url: ^10.1.4
   prettier: 3.8.2
   prompts: ^2.4.2
   react: 19.2.5
@@ -59,9 +59,9 @@ catalog:
   unocss: 66.6.8
   unplugin-auto-import: 21.0.0
   vite: ^8.0.0
-  vite-plugin-solid: 2.11.12
+  vite-plugin-solid: 2.11.17
   vitepress: 2.0.0-alpha.20
-  vue: 3.5.32
+  vue: 3.5.48
 
 catalogMode: strict
 cleanupUnusedCatalogs: true
